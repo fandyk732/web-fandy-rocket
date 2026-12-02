@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState, useEffect } from 'react';
+import VideoMateriSection from '@/components/absen/VideoMateriSection';
 import MateriSection from '@/components/MateriSection';
 import AbsenHeader from '@/components/absen/AbsenHeader';
 import FormAbsen from '@/components/absen/FormAbsen';
@@ -109,6 +110,9 @@ export default function AbsensiPage() {
         isOpen={isOpen}
         onSuccess={fetchRekapAbsen}
       />
+
+      {/* 📍 SECTION 3: Video Penjelasan Dosen */}
+      <VideoMateriSection />
 
       {/* 📍 SECTION 3: Materi Perkuliahan (Google Drive) */}
       <MateriSection />
