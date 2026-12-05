@@ -30,6 +30,15 @@ const VIDEO_MATERI_LIST: VideoMateriItem[] = [
     description:
       'Penjelasan konsep dasar belajar, pengajaran (teaching), pembelajaran (learning), serta karakteristik manusia dewasa.',
   },
+  {
+    id: 'filsafat-pendidikan-2',
+    youtubeId: 'SB9XYiMJe1g',
+    pertemuan: 'Rekaman Google Meet',
+    title: 'Hubungan Nilai dan Moral dalam Tujuan Pendidikan',
+    lecturer: 'R. Ahmad Nur Kholis',
+    description:
+      'Presentasi tentang hubungan nilai dan moral dalam tujuan pendidikan oleh Kelompok 5.',
+  },
 ];
 
 export default function VideoMateriSection() {
