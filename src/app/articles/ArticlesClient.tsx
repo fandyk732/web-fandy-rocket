@@ -120,6 +120,7 @@ export default function ArticlesClient({ articles }: { articles: Article[] }) {
                     </span>
                     <span>•</span>
                     <span>{article.reading_time || '5 min read'}</span>
+                     <label className="text-xs font-medium">min read</label>
                   </div>
                   <h2 className="text-xl font-bold mb-2 group-hover:text-primary transition-colors line-clamp-2">
                     {article.title}

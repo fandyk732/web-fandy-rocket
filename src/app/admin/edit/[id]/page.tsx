@@ -1,5 +1,6 @@
 'use client';
 
+import MarkdownEditor from '@/components/MarkdownEditor'; // sesuaikan path jika berbeda
 import LogoutButton from '@/components/LogoutButton';
 import Link from 'next/link';
 import { useState, useEffect } from 'react';
@@ -472,23 +473,17 @@ export default function EditArticlePage() {
           =================================================== */}
 
           <div className="space-y-2">
-
             <label className="text-sm font-medium">
-              Isi Artikel (Markdown / HTML)
+              Isi Artikel (Markdown)
             </label>
 
-            <textarea
-              rows={20}
+            <MarkdownEditor
               value={formData.content}
-              onChange={(e) =>
-                handleChange('content', e.target.value)
-              }
-              className="w-full px-4 py-3 bg-card border border-border rounded-xl text-sm font-mono leading-6 resize-y"
-              required
+              onChange={(val) => handleChange('content', val)}
             />
 
             <p className="text-xs text-muted-foreground">
-              Konten artikel akan dirender oleh halaman detail artikel.
+              Gunakan tab <strong>Preview Artikel</strong> untuk melihat hasil akhir sebelum menyimpan perubahan.
             </p>
           </div>
 

@@ -183,11 +183,21 @@ export default function MarkdownEditor({ value, onChange }: Props) {
       </h3>
     ),
 
-    p: ({ children }: any) => (
-      <p className="my-5 leading-8 text-foreground/90">
-        {children}
-      </p>
-    ),
+    p: ({ node, children }: any) => {
+      const hasImage = node?.children?.some(
+        (child: any) => child.tagName === 'img'
+      );
+
+      if (hasImage) {
+        return <>{children}</>;
+      }
+
+      return (
+        <p className="my-5 leading-8 text-foreground/90">
+          {children}
+        </p>
+      );
+    },
 
     strong: ({ children }: any) => (
       <strong className="font-semibold text-foreground">
