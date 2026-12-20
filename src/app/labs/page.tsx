@@ -4,6 +4,7 @@ import { useState } from 'react';
 import NetworkTerminal from '@/components/NetworkTerminal';
 import CodePlayground from '@/components/CodePlayground';
 import LabModal from '@/components/LabModal';
+import CloudflareSpeedTest from '@/components/CloudflareSpeedTest';
 
 interface LabItem {
   id: string;
@@ -56,6 +57,14 @@ export default function LabsPage() {
           </div>
         </div>
       ),
+    },
+    {
+      id: 'speed-test',
+      badge: 'INTERACTIVE LAB 4',
+      title: 'Internet Speed Test',
+      description: 'Uji kecepatan download, upload, ping, dan jitter jaringan secara real-time via Cloudflare Edge.',
+      icon: '🚀',
+      component: <CloudflareSpeedTest />,
     },
     // ➕ Mau nambah Lab 4, 5, dst? Tinggal copas objek di atas di sini!
   ];
