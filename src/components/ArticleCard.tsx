@@ -23,7 +23,7 @@ export default function ArticleCard({ article }: ArticleCardProps) {
             </span>
           </div>
           <div className="absolute bottom-4 right-4 flex items-center gap-3">
-            <span className="mono-label text-foreground/60">{article.readingTime}</span>
+            <span className="mono-label text-foreground/60">{article.readingTime} min read</span>
             <span className="mono-label text-muted-foreground">{article.date}</span>
           </div>
         </div>
