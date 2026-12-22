@@ -15,7 +15,7 @@ const contactLinks = [
   },
   {
     label: 'LinkedIn',
-    value: 'https://www.linkedin.com/in/fandyazis',
+    value: 'linkedin.com/in/fandyazis',
     href: 'https://www.linkedin.com/in/fandyazis',
     icon: (
       <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
