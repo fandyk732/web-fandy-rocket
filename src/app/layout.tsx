@@ -7,7 +7,6 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import { ThemeProvider } from '@/components/ThemeProvider';
 import './globals.css';
-import CommandPalette from '@/components/CommandPalette';
 
 // 💡 Menggunakan konfigurasi Variable Font standar (tanpa array weight manual)
 const plusJakartaSans = Plus_Jakarta_Sans({
@@ -75,7 +74,6 @@ export default function RootLayout({
             <Footer />
           </div>
           <BackToTop />
-          <CommandPalette />
         </ThemeProvider>
       </body>
     </html>
