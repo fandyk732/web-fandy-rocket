@@ -27,7 +27,7 @@ export default function TabelRekapAbsen({
   const [selectedStatus, setSelectedStatus] = useState('ALL');
 
   const parseTimestampToDateStr = (timestampStr: string) => {
-    if (!timestampStr) return '';
+    if (!timestampStr || typeof timestampStr !== 'string') return '';
     const datePart = timestampStr.split(',')[0].trim();
     const parts = datePart.split('/');
     if (parts.length === 3) {
@@ -40,15 +40,18 @@ export default function TabelRekapAbsen({
   };
 
   const allFilteredData = rekapList.filter((item) => {
-    const matchesSearch =
-      item.nama.toLowerCase().includes(searchTerm.toLowerCase()) ||
-      item.nim.includes(searchTerm);
+    const namaStr = String(item?.nama ?? '').toLowerCase();
+    const nimStr = String(item?.nim ?? '').toLowerCase();
+    const searchStr = searchTerm.toLowerCase();
 
-    const itemDateStr = parseTimestampToDateStr(item.timestamp);
+    const matchesSearch =
+      namaStr.includes(searchStr) || nimStr.includes(searchStr);
+
+    const itemDateStr = parseTimestampToDateStr(String(item?.timestamp ?? ''));
     const matchesDate = selectedDate ? itemDateStr === selectedDate : true;
 
     const matchesStatus =
-      selectedStatus === 'ALL' ? true : item.status === selectedStatus;
+      selectedStatus === 'ALL' ? true : item?.status === selectedStatus;
 
     return matchesSearch && matchesDate && matchesStatus;
   });

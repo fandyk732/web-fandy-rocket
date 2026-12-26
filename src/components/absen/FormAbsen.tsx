@@ -80,8 +80,11 @@ export default function FormAbsen({ appsScriptUrl, isOpen, onSuccess }: FormAbse
             <label className="text-xs font-medium text-muted-foreground uppercase">NIM Mahasiswa</label>
             <input
               type="text"
+              inputMode="numeric"
+              pattern="[0-9]+"
+              title="NIM hanya boleh berisi angka"
               value={nim}
-              onChange={(e) => setNim(e.target.value)}
+              onChange={(e) => setNim(e.target.value.replace(/\D/g, ''))} // otomatis hapus huruf
               placeholder="Contoh: 20252010573"
               className="w-full px-4 py-2.5 bg-background border border-border rounded-xl text-sm focus:outline-none focus:border-primary disabled:opacity-50 disabled:cursor-not-allowed"
               required
@@ -94,7 +97,7 @@ export default function FormAbsen({ appsScriptUrl, isOpen, onSuccess }: FormAbse
             <input
               type="text"
               value={nama}
-              onChange={(e) => setNama(e.target.value)}
+              onChange={(e) => setNama(e.target.value.replace(/[0-9]/g, ''))} // cegah angka nyasar di nama
               placeholder="Nama sesuai SIAKAD"
               className="w-full px-4 py-2.5 bg-background border border-border rounded-xl text-sm focus:outline-none focus:border-primary disabled:opacity-50 disabled:cursor-not-allowed"
               required
