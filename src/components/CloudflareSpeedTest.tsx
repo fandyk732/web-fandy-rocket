@@ -117,7 +117,7 @@ export default function CloudflareSpeedTest() {
 
       engine.onError = (err: string) => {
         console.error('SpeedTest error:', err);
-        setErrorMsg('Koneksi terganggu atau diblokir oleh browser/ekstensi.');
+        setErrorMsg('Koneksi ditolak server Cloudflare. Coba ganti jaringan (misal dari WiFi ke data seluler) atau matikan VPN/AdBlocker.');
         setPhase('Gagal menguji');
         setStatus('error');
       };
