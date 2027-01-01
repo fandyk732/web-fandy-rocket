@@ -37,7 +37,7 @@ export default function Footer() {
 
         {/* Copyright */}
         <p className="mono-label text-muted-foreground">
-          © 2026 Fandy Aziz
+          © {new Date().getFullYear()} Fandy Aziz
         </p>
       </div>
     </footer>
