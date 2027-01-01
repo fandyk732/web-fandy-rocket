@@ -5,6 +5,7 @@ import NetworkTerminal from '@/components/NetworkTerminal';
 import CodePlayground from '@/components/CodePlayground';
 import LabModal from '@/components/LabModal';
 import CloudflareSpeedTest from '@/components/CloudflareSpeedTest';
+import BloodWasmBenchmark from '@/components/BloodWasmBenchmark';
 
 interface LabItem {
   id: string;
@@ -66,7 +67,14 @@ export default function LabsPage() {
       icon: '🚀',
       component: <CloudflareSpeedTest />,
     },
-    // ➕ Mau nambah Lab 4, 5, dst? Tinggal copas objek di atas di sini!
+    {
+     id: 'lab-5',
+      badge: 'INTERACTIVE LAB 5',
+      title: 'Blood Lab Simulator',
+      description: 'Simulasi Uji Kecepatan Bahasa Pemrograman Blood',
+      icon: '🧪',
+      component: <BloodWasmBenchmark />,
+    }
   ];
 
   return (
